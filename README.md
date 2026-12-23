@@ -13,12 +13,12 @@ Cinema Camera Rig builds a USD camera in Solaris that frames, focuses, distorts 
 
 <a href="#01-install"><img src="assets/readme/install-the-rig.svg" alt="Install the rig" height="64"></a>
 
-<sub>v3.4 release, with v3.5 accuracy work on <code>main</code> · Houdini 21.0 on Windows 10 or 11<br>Nothing to compile. The ten tools come ready built.</sub>
+<sub>v3.5 on <code>main</code>. The latest tagged release is v3.4 · Houdini 21.0 on Windows 10 or 11<br>Nothing to compile. The ten tools come ready built.</sub>
 
 <br>
 
 > [!WARNING]
-> **Updating from v3.3? Your OBJ camera moves will look different.** Lag and damping now use the correct units. Animate the new **Target Pan**, **Tilt** and **Roll** controls instead.
+> **Updating from v3.3? Check your old OBJ camera moves.** v3.4 corrected the units for lag and damping, so they can play back differently. Animate the new **Target Pan**, **Tilt** and **Roll** controls instead.
 
 <br>
 
